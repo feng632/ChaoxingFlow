@@ -1,0 +1,12 @@
+<!doctype html><meta charset=utf-8><title>超星连播 · 随堂答题</title>
+<style>body{background:#eef3fa;color:#18314c;font:16px/1.7 system-ui}main{max-width:540px;margin:6vh auto;padding:32px 40px;background:white;border-radius:22px}label,p{display:block;margin:16px 0}input[type=password],select,button{font:inherit;padding:9px;border:1px solid #abc;border-radius:8px}input[type=password]{width:95%}button{cursor:pointer;color:white;background:#1859bc;padding:9px 18px}#clear{background:white;color:#384965}small{color:#54687d}output{color:teal}</style>
+<main><small>超星连播　/　02</small><h1>随堂答题</h1>
+<label>DeepSeek API Key<input id="key" type="password" autocomplete="off" placeholder="输入 API Key"></label>
+<small>密钥保存在当前浏览器配置中，重启后仍有效。扩展未额外加密，请勿在共用电脑保存。题库未命中时，题干与选项将发往 DeepSeek，可能产生费用。</small>
+<p><button id="forget">删除已保存的密钥</button></p><label>模型　<select id="model"><option>deepseek-flash</option><option>deepseek-v4-pro</option></select></label>
+<label><input type="checkbox" id="enabled"> 自动作答单选、判断、多选和填空，优先使用本地题库</label>
+<label><input type="checkbox" id="submit"> 自动提交并在答对后继续播放</label>
+<p>支持单题、逐题显示、多题同屏和普通文本框。自动提交可能答错并影响成绩。请先核对几道题，再决定是否开启。</p>
+<button id="save">保存设置</button> <button id="clear">清空题库和记录</button> <output id="state"></output>
+<p>保存后在学习页点击扩展图标启动。再次点击即可停止。</p>
+<hr><h3 id="stats"></h3><div id="history"></div></main><script src="settings.js"></script>
