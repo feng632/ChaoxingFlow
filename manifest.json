@@ -1,0 +1,34 @@
+{
+  "manifest_version": 3,
+  "name": "超星 · 顺序连播",
+  "version": "2.4.0",
+  "description": "播完自动点击同一课程的下一节。点击工具栏图标开始或停止。",
+  "permissions": [
+    "storage"
+  ],
+  "host_permissions": [
+    "https://*.chaoxing.com/*",
+    "https://api.deepseek.com/*"
+  ],
+  "background": {
+    "service_worker": "queue.js"
+  },
+  "action": {
+    "default_title": "从此讲开始连播 / 停止连播"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "https://*.chaoxing.com/*"
+      ],
+      "js": [
+        "player.js",
+        "quiz.js"
+      ],
+      "all_frames": true,
+      "match_about_blank": true
+    }
+  ],
+  "options_page": "settings.html"
+}
+
