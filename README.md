@@ -1,8 +1,22 @@
-# ChaoxingFlow · 超星顺序连播
+<div align="center">
+
+# ChaoxingFlow
+
+**超星顺序连播 · Chaoxing video playback**
+
+![Version](https://img.shields.io/badge/version-2.4.0-1463CE)
+![Browser](https://img.shields.io/badge/Edge%20%7C%20Chrome-MV3-087E73)
+
+**简体中文** · [English](README.en.md)
+
+[下载 ZIP](https://github.com/feng632/ChaoxingFlow/archive/refs/heads/main.zip) ｜ [图文安装手册](GUIDE.md) ｜ [English guide](GUIDE.en.md) ｜ [反馈问题](https://github.com/feng632/ChaoxingFlow/issues)
+
+</div>
+
 
 在电脑上看超星学习通视频时，打开一讲，点一次扩展图标。视频结束后，插件会等待约 4.5 秒，再尝试打开下一讲。再次点击图标即可停止连播。
 
-**[下载最新版 ZIP](https://github.com/feng632/ChaoxingFlow/archive/refs/heads/main.zip)**　·　**[第一次使用？打开中文手册](GUIDE.md)**　·　[反馈问题](https://github.com/feng632/ChaoxingFlow/issues)
+
 
 适用于桌面版 Microsoft Edge 和 Chrome。浏览器中显示的名字是 **超星 · 顺序连播**。无需安装编程工具，只用连播无需 API Key。
 
@@ -11,6 +25,8 @@
 1. 下载 ZIP，右键选择「全部解压」。打开解压后的文件夹，找到能直接看见 `manifest.json` 的那一层。
 2. 在地址栏输入 `edge://extensions/` 或 `chrome://extensions/`，开启「开发人员模式」，点击「加载解压缩的扩展」，选择上一步的文件夹。
 3. 打开超星的**视频学习页**，点击右上角拼图里的「超星 · 顺序连播」。看到左下角出现「连播中」就可以开始观看。
+
+![Edge 中的扩展名称、加载按钮和启用开关](docs/install.png)
 
 ## 功能与边界
 
@@ -39,4 +55,6 @@
 | `settings.html` / `settings.js` | 设置页面和本地记录 |
 
 本项目为独立开发的浏览器扩展，与超星及 DeepSeek 无官方关联。
+
+
 
